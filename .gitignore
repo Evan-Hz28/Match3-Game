@@ -1,0 +1,96 @@
+# 编译生成的目录
+build/
+bin/
+obj/
+out/
+dist/
+temp/
+tmp/
+
+# CMake 生成文件
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+Testing/
+*.cmake.user
+
+# Visual Studio 临时文件
+.vs/
+*.sln
+*.vcxproj
+*.filters
+*.user
+*.suo
+*.userosscache
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.ipch
+*.tlog
+*.lastbuildstate
+/Debug/
+/Release/
+/x64/
+/Win32/
+proj.win32/Debug/
+proj.win32/Release/
+proj.win32/x64/
+proj.win32/Win32/
+
+# 编译中间产物和调试符号
+*.obj
+*.o
+*.pdb
+*.idb
+*.ilk
+*.exp
+*.exe
+*.app
+*.apk
+*.aab
+*.ipa
+
+# Android / Gradle 本地与构建产物
+proj.android/.gradle/
+proj.android/build/
+proj.android/app/build/
+proj.android/local.properties
+*.keystore
+*.jks
+
+# Xcode / iOS / macOS 本地与构建产物
+DerivedData/
+*.xcuserstate
+*.xcuserdata/
+*.xcscmblueprint
+*.moved-aside
+*.hmap
+
+# Cocos 引擎临时目录（如果你的 cocos2d 文件夹很大，建议只传 Classes 和 Resources）
+# 但如果是面试作业，建议带着 cocos2d 源码，但过滤掉它的编译产物
+cocos2d/build/
+cocos2d/external/
+cocos2d/CMakeFiles/
+cocos2d/CMakeCache.txt
+
+# AI 工具缓存
+.codex/
+.agents/
+
+# 编辑器和本地环境
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+*.tmp
+*.log
+
+# 系统文件
+Thumbs.db
+.DS_Store
+desktop.ini
